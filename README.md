@@ -134,6 +134,7 @@ Contributions are VERY welcome!
 - [DeepLabCut - Markerless pose estimation for quantifying behavior and movement kinematics in neuroscience experiments, using transfer learning from ImageNet-pretrained networks](https://github.com/DeepLabCut/DeepLabCut)
 - [Geppetto - Web-based, open-source visualization platform for computational biology](http://www.geppetto.org/)
 - [NeuronUnit - Data-driven model validation for neuroscience](https://github.com/scidash/neuronunit)
+- [NeuroRelay - Streaming movement decoding from cortical spiking recordings across recording sessions, with causal replay, calibration accounting and an inspectable decision trace](https://github.com/nazeeh111/NeuroRelay)
 - [SpectraVis - Network visualization tool for functional brain connectivity in-browser](https://github.com/NeurophysVis/SpectraVis)
 - [Vaa3D - 3D Visualization-Assisted Analysis](http://www.alleninstitute.org/what-we-do/brain-science/research/products-tools/vaa3d/)
 
