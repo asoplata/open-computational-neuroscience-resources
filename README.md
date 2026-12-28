@@ -198,6 +198,7 @@ Contributions are VERY welcome!
 
 - [Course: Computational Neuroscience at Coursera](https://www.coursera.org/learn/computational-neuroscience)
 - [Course: Introduction To Modern Brain-Computer Interface Design](https://sccn.ucsd.edu/wiki/Introduction_To_Modern_Brain-Computer_Interface_Design)
+- [Course: Computational Cognitive Science, with notebooks on fMRI encoding models, single neurons, Bayesian perception and the ventral stream (in progress)](https://modelsofmind.com/teaching/computational-cognitive-science/)
 - [Course: Computational Neuroscience: Neuronal Dynamics of Cognition at edX](https://www.edx.org/course/computational-neuroscience-neuronal-dynamics-of-cognition)
 - [Course/Curriculum: Mathematical Tools for Neuroscientists](https://ebatty.github.io/MathToolsforNeuroscience/intro.html)
 - [Courses: Neuromatch Academy hands-on courses in either Computational Neuroscience or Deep Learning](https://academy.neuromatch.io/courses)
